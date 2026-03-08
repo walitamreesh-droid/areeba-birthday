@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday Areeba 🎂</title>
+
+<link rel="stylesheet" href="style.css">
+<link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<!-- STRING LIGHTS -->
+<div class="stringlight top-left"></div>
+<div class="stringlight top-right"></div>
+
+<!-- BALLOONS -->
+<div class="balloon"></div>
+<div class="balloon"></div>
+<div class="balloon"></div>
+<div class="balloon"></div>
+<div class="balloon"></div>
+<div class="balloon"></div>
+
+<!-- MUSIC & SOUNDS -->
+<audio id="music" loop>
+  <source src="https://www.orangefreesounds.com/wp-content/uploads/2016/06/Happy-birthday-song.mp3" type="audio/mpeg">
+</audio>
+<audio id="blowSound">
+  <source src="https://www.orangefreesounds.com/wp-content/uploads/2016/06/Candle-blow.mp3" type="audio/mpeg">
+</audio>
+<audio id="popSound">
+  <source src="https://www.orangefreesounds.com/wp-content/uploads/2016/06/Balloon-pop.mp3" type="audio/mpeg">
+</audio>
+
+<!-- SLIDES -->
+<div id="slide1" class="container">
+  <h1>Hey Areeba 💜</h1>
+  <p>Are you ready for your birthday surprise?</p>
+  <button onclick="gotoSlide2()">Let's Go!</button>
+</div>
+
+<div id="slide2" class="container hidden">
+  <h1>Blow the Candle!</h1>
+  <p>Make a wish 🎂</p>
+  <div class="cake" id="cake">
+    <div id="flame" class="flame"></div>
+    <div class="candle"></div>
+    <div class="layer layer3"></div>
+    <div class="layer layer2"></div>
+    <div class="layer layer1"></div>
+  </div>
+  <button id="blowBtn" onclick="blowCandles()">Blow Candle</button>
+  <button id="nextBtn" class="hidden" onclick="gotoSlide3()">Next</button>
+</div>
+
+<div id="slide3" class="container hidden">
+  <h1>Ready for your message?</h1>
+  <button onclick="gotoSlide4()">Yes!</button>
+</div>
+
+<div id="slide4" class="container hidden">
+  <h1>Your Special Message 💖</h1>
+  <p id="typedText" class="note"></p>
+</div>
+
+<script src="script.js" defer></script>
+<script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+</body>
+</html>
